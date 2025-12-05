@@ -1,0 +1,17 @@
+[package]
+name = "tutorial-xdp-ebpf"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+tutorial-xdp-common = { path = "../tutorial-xdp-common" }
+
+aya-ebpf = { workspace = true }
+aya-log-ebpf = { workspace = true }
+
+[build-dependencies]
+which = { workspace = true }
+
+[[bin]]
+name = "tutorial-xdp"
+path = "src/main.rs"
